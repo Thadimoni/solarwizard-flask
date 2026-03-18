@@ -1,0 +1,502 @@
+/* ==========================================
+   PREMIUM ABOUT PAGE - SOLAR WIZARD NIGERIA
+========================================== */
+
+/* SECTION SPACING */
+.section-space {
+    padding: 90px 0;
+}
+
+/* HERO SECTION */
+.about-hero {
+    background: linear-gradient(rgba(3, 27, 78, 0.88), rgba(3, 27, 78, 0.88)),
+                url('../images/light2.jpg') center/cover no-repeat;
+    color: #fff;
+    text-align: center;
+    padding: 150px 0 90px;
+}
+
+.about-hero h1 {
+    font-size: 3rem;
+    line-height: 1.2;
+    max-width: 950px;
+    margin: 18px auto 18px;
+    font-weight: 800;
+}
+
+.about-hero p {
+    max-width: 780px;
+    margin: auto;
+    font-size: 1.05rem;
+    line-height: 1.8;
+    color: rgba(255,255,255,0.9);
+}
+
+/* TAG */
+.about-tag {
+    display: inline-block;
+    background: #f5b400;
+    color: #031b4e;
+    padding: 8px 16px;
+    border-radius: 50px;
+    font-size: 0.85rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.about-tag.dark {
+    background: rgba(245, 180, 0, 0.12);
+    color: #f5b400;
+    border: 1px solid rgba(245, 180, 0, 0.3);
+}
+
+/* SECTION HEADING */
+.section-heading {
+    margin-bottom: 45px;
+}
+
+.section-heading.center {
+    text-align: center;
+}
+
+.section-heading h2 {
+    font-size: 2.2rem;
+    color: #0a1f44;
+    margin: 15px 0 14px;
+    line-height: 1.25;
+    font-weight: 800;
+}
+
+.section-heading p {
+    color: #5f6b7a;
+    line-height: 1.8;
+    font-size: 1rem;
+    max-width: 760px;
+    margin: auto;
+}
+
+/* ABOUT STORY */
+.about-story {
+    background: #fff;
+}
+
+.about-grid {
+    display: grid;
+    grid-template-columns: 1fr 1.08fr;
+    gap: 42px;
+    align-items: center;
+}
+
+.about-image img {
+    width: 100%;
+    border-radius: 24px;
+    object-fit: cover;
+    box-shadow: 0 20px 50px rgba(0,0,0,0.08);
+}
+
+.about-content h2 {
+    font-size: 2.2rem;
+    color: #0a1f44;
+    margin: 15px 0;
+    line-height: 1.25;
+    font-weight: 800;
+}
+
+.about-content p {
+    color: #5f6b7a;
+    line-height: 1.9;
+    margin-bottom: 16px;
+    font-size: 1rem;
+}
+
+.about-features {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+    margin: 28px 0 30px;
+}
+
+.feature-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #0a1f44;
+    font-weight: 600;
+    font-size: 0.95rem;
+}
+
+.feature-item i {
+    color: #f5b400;
+    font-size: 1rem;
+}
+
+/* STATS SECTION */
+.about-stats {
+    background: linear-gradient(135deg, #031b4e 0%, #0a2f73 100%);
+    padding: 80px 0;
+}
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px;
+}
+
+.stat-card {
+    background: rgba(255,255,255,0.06);
+    border: 1px solid rgba(255,255,255,0.08);
+    border-radius: 22px;
+    text-align: center;
+    padding: 35px 20px;
+    backdrop-filter: blur(6px);
+    transition: 0.3s ease;
+}
+
+.stat-card:hover {
+    transform: translateY(-6px);
+    background: rgba(255,255,255,0.08);
+}
+
+.stat-card h3 {
+    font-size: 2.4rem;
+    color: #f5b400;
+    margin-bottom: 10px;
+    font-weight: 800;
+}
+
+.stat-card p {
+    color: rgba(255,255,255,0.86);
+    font-size: 0.95rem;
+    line-height: 1.6;
+}
+
+/* MISSION & VISION */
+.mission-vision {
+    background: #f8fbff;
+}
+
+.mv-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+}
+
+.mv-card {
+    background: #fff;
+    border-radius: 24px;
+    padding: 35px 30px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.06);
+    border: 1px solid #eef2f7;
+    transition: 0.3s ease;
+}
+
+.mv-card:hover {
+    transform: translateY(-8px);
+}
+
+.mv-icon {
+    width: 60px;
+    height: 60px;
+    border-radius: 18px;
+    background: rgba(245, 180, 0, 0.12);
+    color: #f5b400;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.4rem;
+    margin-bottom: 18px;
+}
+
+.mv-card h3 {
+    font-size: 1.4rem;
+    color: #0a1f44;
+    margin-bottom: 12px;
+    font-weight: 700;
+}
+
+.mv-card p {
+    color: #5f6b7a;
+    line-height: 1.8;
+}
+
+/* LEADERSHIP SECTION */
+.leadership {
+    background: #ffffff;
+}
+
+.leadership-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px;
+    margin-top: 10px;
+}
+
+.leader-card {
+    background: #fff;
+    border-radius: 24px;
+    overflow: hidden;
+    border: 1px solid #eef2f7;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.06);
+    transition: 0.3s ease;
+}
+
+.leader-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 45px rgba(0,0,0,0.08);
+}
+
+.leader-image {
+    position: relative;
+    overflow: hidden;
+}
+
+.leader-image img {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    display: block;
+    transition: 0.4s ease;
+}
+
+.leader-card:hover .leader-image img {
+    transform: scale(1.05);
+}
+
+.leader-content {
+    padding: 24px;
+}
+
+.leader-content h3 {
+    font-size: 1.18rem;
+    color: #0a1f44;
+    margin-bottom: 8px;
+    font-weight: 700;
+    line-height: 1.4;
+}
+
+.leader-content span {
+    display: inline-block;
+    font-size: 0.9rem;
+    color: #f5b400;
+    font-weight: 700;
+    margin-bottom: 14px;
+    line-height: 1.5;
+}
+
+.leader-content p {
+    color: #5f6b7a;
+    line-height: 1.8;
+    font-size: 0.95rem;
+}
+
+/* WHY CHOOSE US */
+.why-choose {
+    background: #f8fbff;
+}
+
+.choose-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px;
+}
+
+.choose-card {
+    background: #fff;
+    border: 1px solid #eef2f7;
+    border-radius: 22px;
+    padding: 30px 24px;
+    text-align: center;
+    box-shadow: 0 12px 30px rgba(0,0,0,0.05);
+    transition: 0.3s ease;
+}
+
+.choose-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 18px 40px rgba(0,0,0,0.08);
+}
+
+.choose-card i {
+    font-size: 2rem;
+    color: #f5b400;
+    margin-bottom: 18px;
+}
+
+.choose-card h3 {
+    font-size: 1.15rem;
+    color: #0a1f44;
+    margin-bottom: 12px;
+    font-weight: 700;
+    line-height: 1.4;
+}
+
+.choose-card p {
+    color: #5f6b7a;
+    line-height: 1.8;
+    font-size: 0.95rem;
+}
+
+/* CTA SECTION */
+.about-cta {
+    background: linear-gradient(rgba(3, 27, 78, 0.92), rgba(3, 27, 78, 0.92)),
+                url('images/solar2.jpg') center/cover no-repeat;
+    color: #fff;
+    text-align: center;
+    padding: 90px 0;
+}
+
+.about-cta h2 {
+    font-size: 2.5rem;
+    margin: 18px 0 16px;
+    line-height: 1.2;
+    font-weight: 800;
+}
+
+.about-cta p {
+    max-width: 760px;
+    margin: auto;
+    color: rgba(255,255,255,0.88);
+    line-height: 1.8;
+    font-size: 1rem;
+}
+
+.cta-buttons {
+    margin-top: 28px;
+    display: flex;
+    justify-content: center;
+    gap: 14px;
+    flex-wrap: wrap;
+}
+
+/* DARK CTA BUTTON */
+.btn-secondary-dark {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    padding: 14px 24px;
+    border-radius: 12px;
+    font-weight: 700;
+    font-size: 0.95rem;
+    transition: 0.3s ease;
+    border: 1px solid rgba(255,255,255,0.25);
+    color: #fff;
+    background: transparent;
+}
+
+.btn-secondary-dark:hover {
+    background: rgba(255,255,255,0.08);
+    transform: translateY(-3px);
+}
+
+/* RESPONSIVE */
+@media (max-width: 1200px) {
+    .leadership-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .choose-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 1100px) {
+    .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 992px) {
+    .about-grid,
+    .mv-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .about-hero h1 {
+        font-size: 2.4rem;
+    }
+
+    .about-content h2,
+    .section-heading h2 {
+        font-size: 2rem;
+    }
+}
+
+@media (max-width: 768px) {
+    .section-space {
+        padding: 70px 0;
+    }
+
+    .about-hero {
+        padding: 130px 0 70px;
+    }
+
+    .about-hero h1 {
+        font-size: 2rem;
+    }
+
+    .about-hero p {
+        font-size: 0.96rem;
+    }
+
+    .about-content h2,
+    .section-heading h2,
+    .about-cta h2 {
+        font-size: 1.7rem;
+    }
+
+    .about-features {
+        grid-template-columns: 1fr;
+    }
+
+    .stats-grid,
+    .leadership-grid,
+    .choose-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .mv-card,
+    .choose-card,
+    .leader-content {
+        padding: 24px 20px;
+    }
+
+    .cta-buttons {
+        flex-direction: column;
+    }
+
+    .btn-primary,
+    .btn-secondary-dark {
+        width: 100%;
+    }
+
+    .leader-image img {
+        width: 100%;
+        height: auto;
+        display: block;
+        object-fit: contain;
+    }
+}
+
+@media (max-width: 480px) {
+    .about-hero h1 {
+        font-size: 1.7rem;
+    }
+
+    .about-content h2,
+    .section-heading h2,
+    .about-cta h2 {
+        font-size: 1.45rem;
+    }
+
+    .stat-card h3 {
+        font-size: 2rem;
+    }
+
+    .leader-image img {
+     width: 100%;
+        height: auto;
+        display: block;
+        object-fit: contain;
+    }
+}

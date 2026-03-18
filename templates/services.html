@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Services | Solar Wizard Nigeria</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}" />
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/services.css') }}" />
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- =========================
+       HEADER
+  ========================== -->
+  <header class="header">
+    <div class="container nav">
+      <h2 class="logo">
+        <img src="{{ url_for('static', filename='images/solar_logo1.png') }}" alt="Solar Wizard Nigeria Logo">
+      </h2>
+
+      <div class="menu-toggle" id="menu-toggle">☰</div>
+
+      <nav id="navbar">
+        <ul>
+          <li><a href="{{ url_for('home') }}">HOME</a></li>
+          <li><a href="{{ url_for('about') }}">ABOUT</a></li>
+          <li><a href="{{ url_for('services') }}" class="active">SERVICES</a></li>
+          <li><a href="{{ url_for('projects') }}">PROJECTS</a></li>
+          <li><a href="{{ url_for('contact') }}">CONTACT</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- =========================
+       PAGE HERO
+  ========================== -->
+  <section class="services-hero">
+    <div class="services-hero-overlay"></div>
+    <div class="container services-hero-content reveal">
+      <span class="page-tag">Our Expertise</span>
+      <h1>Premium Solar & Infrastructure Services</h1>
+      <p>
+        We deliver end-to-end solar energy and outdoor infrastructure solutions,
+        from concept and design to installation, commissioning, and long-term support.
+      </p>
+      <a href="{{ url_for('contact') }}" class="btn primary">Request a Consultation</a>
+    </div>
+  </section>
+
+  <!-- =========================
+       CORE SERVICES
+  ========================== -->
+  <section class="core-services section-space">
+    <div class="container">
+      <div class="section-heading center reveal">
+        <span class="section-tag">Core Services</span>
+        <h2>Our Service Portfolio</h2>
+      </div>
+
+      <div class="services-grid">
+        <div class="service-card reveal">
+          <div class="service-icon">
+            <i class="fas fa-lightbulb"></i>
+          </div>
+          <h3>Solar Street Lighting</h3>
+          <p>Deployment of high-performance solar street lights for highways, estates, communities, campuses, and public infrastructure projects.</p>
+          <ul>
+            <li>Roadway & highway installations</li>
+            <li>Community and estate lighting</li>
+            <li>Government emergency lighting projects</li>
+            <li>Outdoor lighting system upgrades</li>
+          </ul>
+        </div>
+
+        <div class="service-card reveal">
+          <div class="service-icon">
+            <i class="fas fa-solar-panel"></i>
+          </div>
+          <h3>Solar Power Installation</h3>
+          <p>Design and installation of dependable solar energy systems for residential, commercial, institutional, and industrial applications.</p>
+          <ul>
+            <li>Residential solar systems</li>
+            <li>Commercial solar deployment</li>
+            <li>Industrial power solutions</li>
+            <li>Hybrid and off-grid systems</li>
+          </ul>
+        </div>
+
+        <div class="service-card reveal">
+          <div class="service-icon">
+            <i class="fas fa-battery-full"></i>
+          </div>
+          <h3>Battery & Energy Storage Solutions</h3>
+          <p>Smart backup systems powered by advanced lithium and inverter technology to ensure reliable power availability day and night.</p>
+          <ul>
+            <li>Lithium battery integration</li>
+            <li>Backup power systems</li>
+            <li>Energy storage optimization</li>
+            <li>Load balancing solutions</li>
+          </ul>
+        </div>
+
+        <div class="service-card reveal">
+          <div class="service-icon">
+            <i class="fas fa-drafting-compass"></i>
+          </div>
+          <h3>Needs Assessment & System Design</h3>
+          <p>Detailed project analysis, load estimation, and technical design to ensure every solution is engineered for maximum efficiency and long-term value.</p>
+          <ul>
+            <li>Site surveys & energy audits</li>
+            <li>Load and capacity analysis</li>
+            <li>Technical drawings & layouts</li>
+            <li>Customized solution planning</li>
+          </ul>
+        </div>
+
+        <div class="service-card reveal">
+          <div class="service-icon">
+            <i class="fas fa-hard-hat"></i>
+          </div>
+          <h3>Project Execution & Commissioning</h3>
+          <p>Full-scale implementation and commissioning of solar and infrastructure projects delivered to strict technical and operational standards.</p>
+          <ul>
+            <li>Turnkey project management</li>
+            <li>Field deployment & installation</li>
+            <li>System testing & commissioning</li>
+            <li>Handover documentation</li>
+          </ul>
+        </div>
+
+        <div class="service-card reveal">
+          <div class="service-icon">
+            <i class="fas fa-tools"></i>
+          </div>
+          <h3>Maintenance & Post-Installation Support</h3>
+          <p>Preventive maintenance, troubleshooting, repairs, and ongoing technical support to keep your solar systems operating at peak performance.</p>
+          <ul>
+            <li>Routine inspections</li>
+            <li>Fault diagnosis & repairs</li>
+            <li>Performance optimization</li>
+            <li>Long-term support plans</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================
+       FLAGSHIP PRODUCT SECTION
+  ========================== -->
+  <section class="flagship section-space">
+    <div class="container flagship-grid">
+      <div class="flagship-image reveal">
+        <img src="{{ url_for('static', filename='images/hero1.jpg') }}" alt="Everlight Solar Street Light">
+      </div>
+
+      <div class="flagship-content reveal">
+        <span class="section-tag">Flagship Product</span>
+        <h2>Everlight Solar Street Light</h2>
+        <p>Our flagship product, <strong>Everlight Solar Street Light</strong>, is NDDC-verified and trusted for emergency response, public infrastructure, and large-scale deployment projects.</p>
+
+        <div class="flagship-features">
+          <div class="feature-box">
+            <i class="fas fa-check-circle"></i>
+            <span>NDDC-Verified Performance</span>
+          </div>
+          <div class="feature-box">
+            <i class="fas fa-check-circle"></i>
+            <span>Built for Large-Scale Projects</span>
+          </div>
+          <div class="feature-box">
+            <i class="fas fa-check-circle"></i>
+            <span>Durable Outdoor Engineering</span>
+          </div>
+          <div class="feature-box">
+            <i class="fas fa-check-circle"></i>
+            <span>Energy Efficient & Reliable</span>
+          </div>
+        </div>
+
+        <a href="{{ url_for('projects') }}" class="btn secondary">View Our Projects</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================
+       CTA SECTION
+  ========================== -->
+  <section class="services-cta">
+    <div class="container reveal">
+      <h2>Need a Trusted Solar & Infrastructure Partner?</h2>
+      <p>Let Solar Wizard Nigeria deliver a premium solution tailored to your project goals, budget, and long-term energy needs.</p>
+      <a href="{{ url_for('contact') }}" class="btn primary">Contact Us Today</a>
+    </div>
+  </section>
+
+  <!-- =========================
+       FOOTER
+  ========================== -->
+  <footer>
+    <p>© 2026 Solar Wizard Nigeria. All Rights Reserved.</p>
+  </footer>
+
+  <!-- JS -->
+  <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>

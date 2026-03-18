@@ -1,0 +1,516 @@
+/* =========================
+   SERVICES PAGE STYLES
+========================= */
+
+:root {
+    --primary: #0a1f44;
+    --secondary: #f5b400;
+    --text-dark: #1f2d3d;
+    --text-light: #5f6b7a;
+    --white: #ffffff;
+    --bg-light: #f8fbff;
+    --border: #e8eef5;
+    --shadow: 0 18px 45px rgba(0, 0, 0, 0.08);
+    --shadow-hover: 0 22px 55px rgba(0, 0, 0, 0.12);
+}
+
+/* =========================
+   GLOBAL HELPERS
+========================= */
+.section-space {
+    padding: 100px 0;
+}
+
+.section-heading {
+    max-width: 850px;
+    margin: 0 auto 50px;
+}
+
+.section-heading.center {
+    text-align: center;
+}
+
+.section-tag,
+.page-tag {
+    display: inline-block;
+    background: rgba(245, 180, 0, 0.12);
+    color: var(--secondary);
+    font-size: 0.9rem;
+    font-weight: 700;
+    padding: 10px 18px;
+    border-radius: 999px;
+    margin-bottom: 18px;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+}
+
+.section-heading h2 {
+    font-size: 2.6rem;
+    color: var(--primary);
+    margin-bottom: 16px;
+    line-height: 1.2;
+    font-weight: 800;
+}
+
+.section-heading p {
+    font-size: 1.05rem;
+    color: var(--text-light);
+    line-height: 1.9;
+}
+
+/* =========================
+   HERO SECTION
+========================= */
+.services-hero {
+    position: relative;
+    min-height: 88vh;
+    display: flex;
+    align-items: center;
+    background:
+        linear-gradient(rgba(10, 31, 68, 0.75), rgba(10, 31, 68, 0.85)),
+        url("../images/solar1.jpg") center/cover no-repeat;
+    overflow: hidden;
+}
+
+.services-hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(circle at top right, rgba(245,180,0,0.18), transparent 35%);
+    pointer-events: none;
+}
+
+.services-hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 850px;
+    text-align: center;
+    margin: 0 auto;
+    padding-top: 60px;
+}
+
+.services-hero-content h1 {
+    font-size: 3.4rem;
+    color: var(--white);
+    line-height: 1.15;
+    margin-bottom: 20px;
+    font-weight: 800;
+}
+
+.services-hero-content p {
+    font-size: 1.1rem;
+    color: rgba(255,255,255,0.9);
+    line-height: 1.9;
+    max-width: 760px;
+    margin: 0 auto 30px;
+}
+
+/* =========================
+   INTRO
+========================= */
+.services-intro {
+    background: var(--white);
+}
+
+/* =========================
+   CORE SERVICES
+========================= */
+.core-services {
+    background: var(--bg-light);
+}
+
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+}
+
+.service-card {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 24px;
+    padding: 32px 28px;
+    box-shadow: var(--shadow);
+    transition: 0.35s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.service-card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 5px;
+    background: linear-gradient(90deg, var(--secondary), #ffd34d);
+}
+
+.service-card:hover {
+    transform: translateY(-10px);
+    box-shadow: var(--shadow-hover);
+}
+
+.service-icon {
+    width: 72px;
+    height: 72px;
+    border-radius: 18px;
+    background: rgba(245, 180, 0, 0.12);
+    color: var(--secondary);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.8rem;
+    margin-bottom: 22px;
+}
+
+.service-card h3 {
+    font-size: 1.35rem;
+    color: var(--primary);
+    margin-bottom: 14px;
+    font-weight: 700;
+}
+
+.service-card p {
+    color: var(--text-light);
+    line-height: 1.8;
+    margin-bottom: 18px;
+    font-size: 0.97rem;
+}
+
+.service-card ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.service-card ul li {
+    position: relative;
+    padding-left: 24px;
+    margin-bottom: 10px;
+    color: var(--text-dark);
+    line-height: 1.6;
+    font-size: 0.95rem;
+}
+
+.service-card ul li::before {
+    content: "•";
+    position: absolute;
+    left: 0;
+    top: 0;
+    color: var(--secondary);
+    font-size: 1.2rem;
+    font-weight: bold;
+}
+
+/* =========================
+   FLAGSHIP SECTION
+========================= */
+.flagship {
+    background: var(--white);
+}
+
+.flagship-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+    align-items: center;
+}
+
+.flagship-image img {
+    width: 100%;
+    border-radius: 28px;
+    display: block;
+    box-shadow: var(--shadow);
+    object-fit: cover;
+    min-height: 500px;
+}
+
+.flagship-content h2 {
+    font-size: 2.5rem;
+    color: var(--primary);
+    margin-bottom: 18px;
+    line-height: 1.2;
+}
+
+.flagship-content p {
+    color: var(--text-light);
+    line-height: 1.9;
+    margin-bottom: 28px;
+    font-size: 1rem;
+}
+
+.flagship-features {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+    margin-bottom: 30px;
+}
+
+.feature-box {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: #f9fbfd;
+    border: 1px solid var(--border);
+    padding: 16px 18px;
+    border-radius: 16px;
+    color: var(--text-dark);
+    font-weight: 600;
+}
+
+.feature-box i {
+    color: var(--secondary);
+}
+
+/* =========================
+   WHY CHOOSE US
+========================= */
+.why-services {
+    background: var(--bg-light);
+}
+
+.why-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px;
+}
+
+.why-card {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 22px;
+    padding: 28px 24px;
+    text-align: center;
+    box-shadow: 0 12px 30px rgba(0,0,0,0.05);
+    transition: 0.3s ease;
+}
+
+.why-card:hover {
+    transform: translateY(-8px);
+    box-shadow: var(--shadow);
+}
+
+.why-card i {
+    font-size: 2rem;
+    color: var(--secondary);
+    margin-bottom: 18px;
+}
+
+.why-card h3 {
+    font-size: 1.15rem;
+    color: var(--primary);
+    margin-bottom: 12px;
+    font-weight: 700;
+}
+
+.why-card p {
+    color: var(--text-light);
+    line-height: 1.8;
+    font-size: 0.95rem;
+}
+
+/* =========================
+   PROCESS
+========================= */
+.process {
+    background: var(--white);
+}
+
+.process-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px;
+}
+
+.process-step {
+    background: #f9fbfd;
+    border: 1px solid var(--border);
+    border-radius: 24px;
+    padding: 32px 24px;
+    text-align: center;
+    transition: 0.3s ease;
+}
+
+.process-step:hover {
+    transform: translateY(-8px);
+    box-shadow: var(--shadow);
+}
+
+.step-number {
+    width: 68px;
+    height: 68px;
+    margin: 0 auto 18px;
+    border-radius: 50%;
+    background: var(--primary);
+    color: var(--white);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 800;
+    font-size: 1.2rem;
+}
+
+.process-step h3 {
+    color: var(--primary);
+    margin-bottom: 10px;
+    font-size: 1.15rem;
+}
+
+.process-step p {
+    color: var(--text-light);
+    line-height: 1.8;
+    font-size: 0.95rem;
+}
+
+/* =========================
+   CTA
+========================= */
+.services-cta {
+    padding: 100px 0;
+    background:
+        linear-gradient(rgba(10, 31, 68, 0.92), rgba(10, 31, 68, 0.92)),
+        url("images/solar3.jpg") center/cover no-repeat;
+    text-align: center;
+}
+
+.services-cta h2 {
+    color: var(--white);
+    font-size: 2.5rem;
+    margin-bottom: 16px;
+    line-height: 1.2;
+}
+
+.services-cta p {
+    max-width: 760px;
+    margin: 0 auto 28px;
+    color: rgba(255,255,255,0.88);
+    line-height: 1.9;
+    font-size: 1rem;
+}
+
+/* =========================
+   BUTTON IMPROVEMENTS
+========================= */
+.btn.secondary {
+    display: inline-block;
+    background: transparent;
+    color: var(--primary);
+    border: 2px solid var(--primary);
+    padding: 14px 28px;
+    border-radius: 999px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+.btn.secondary:hover {
+    background: var(--primary);
+    color: var(--white);
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+@media (max-width: 1200px) {
+    .services-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .why-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .process-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 992px) {
+    .services-hero-content h1 {
+        font-size: 2.8rem;
+    }
+
+    .flagship-grid {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .flagship-content {
+        text-align: center;
+    }
+
+    .flagship-features {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .flagship-content .btn {
+        margin-top: 10px;
+    }
+}
+
+@media (max-width: 768px) {
+    .section-space {
+        padding: 75px 0;
+    }
+
+    .services-hero {
+        min-height: 78vh;
+    }
+
+    .services-hero-content {
+        padding-top: 40px;
+    }
+
+    .services-hero-content h1 {
+        font-size: 2.2rem;
+    }
+
+    .services-hero-content p {
+        font-size: 1rem;
+    }
+
+    .section-heading h2 {
+        font-size: 2rem;
+    }
+
+    .services-grid,
+    .why-grid,
+    .process-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .flagship-features {
+        grid-template-columns: 1fr;
+    }
+
+    .flagship-image img {
+        min-height: auto;
+    }
+
+    .services-cta h2 {
+        font-size: 2rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .services-hero-content h1 {
+        font-size: 1.8rem;
+    }
+
+    .section-heading h2,
+    .flagship-content h2,
+    .services-cta h2 {
+        font-size: 1.7rem;
+    }
+
+    .service-card,
+    .why-card,
+    .process-step {
+        padding: 24px 20px;
+    }
+
+    .feature-box {
+        font-size: 0.92rem;
+        padding: 14px 16px;
+    }
+}

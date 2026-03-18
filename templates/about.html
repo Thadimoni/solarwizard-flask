@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About | Solar Wizard Nigeria</title>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <!-- Global CSS -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+
+    <!-- About Page CSS -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/about.css') }}">
+</head>
+<body>
+
+    <!-- HEADER / NAVBAR -->
+    <header class="header">
+        <div class="container nav">
+            <h2 class="logo">
+                <img src="{{ url_for('static', filename='images/solar_logo1.png') }}" alt="Solar Wizard Nigeria Logo">
+            </h2>
+
+            <div class="menu-toggle" id="menu-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+
+            <nav id="navbar">
+                <ul>
+                    <li><a href="{{ url_for('home') }}">HOME</a></li>
+                    <li><a href="{{ url_for('about') }}" class="active">ABOUT</a></li>
+                    <li><a href="{{ url_for('services') }}">SERVICES</a></li>
+                    <li><a href="{{ url_for('projects') }}">PROJECTS</a></li>
+                    <li><a href="{{ url_for('contact') }}">CONTACT</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="about-hero">
+        <div class="container reveal">
+            <span class="about-tag">About Solar Wizard Nigeria</span>
+            <h1>Leading Solar Energy & Infrastructure Solutions Across Africa</h1>
+            <p>
+                We deliver smart, reliable, and large-scale solar infrastructure solutions with
+                a strong focus on solar street lighting, project execution, and energy-efficient
+                outdoor lighting systems.
+            </p>
+        </div>
+    </section>
+
+    <!-- COMPANY STORY -->
+    <section class="about-story section-space">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-image reveal">
+                    <img src="{{ url_for('static', filename='images/solar1.jpg') }}" alt="Solar Wizard Nigeria Project Installation">
+                </div>
+
+                <div class="about-content reveal">
+                    <span class="about-tag dark">Who We Are</span>
+                    <h2>Building Sustainable Energy Infrastructure That Transforms Communities</h2>
+
+                    <p>
+                        Solar Wizard Nigeria is a leading solar energy and infrastructure solutions company
+                        specializing in solar street lighting, project execution, and energy-efficient outdoor
+                        lighting systems.
+                    </p>
+
+                    <p>
+                        We provide end-to-end solutions, from needs assessment and design to installation,
+                        commissioning, and post-installation support. Our work spans government projects,
+                        community development initiatives, and private sector installations across Africa and beyond.
+                    </p>
+
+                    <p>
+                        Our flagship product, <strong>Everlight Solar Street Light</strong>, is NDDC-verified and widely
+                        trusted for emergency response and large-scale infrastructure projects.
+                    </p>
+
+                    <div class="about-features">
+                        <div class="feature-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>End-to-End Project Delivery</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>NDDC-Verified Solar Solutions</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Government & Private Sector Expertise</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fas fa-check-circle"></i>
+                            <span>Post-Installation Support & Maintenance</span>
+                        </div>
+                    </div>
+
+                    <a href="{{ url_for('contact') }}" class="btn-primary">Talk to Our Team</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- STATS SECTION -->
+    <section class="about-stats">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-card reveal">
+                    <h3>100+</h3>
+                    <p>Infrastructure Projects Delivered</p>
+                </div>
+                <div class="stat-card reveal">
+                    <h3>24/7</h3>
+                    <p>Project Support & Maintenance</p>
+                </div>
+                <div class="stat-card reveal">
+                    <h3>Africa</h3>
+                    <p>Regional Reach & Execution</p>
+                </div>
+                <div class="stat-card reveal">
+                    <h3>NDDC</h3>
+                    <p>Verified Flagship Product</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- MISSION & VISION -->
+    <section class="mission-vision section-space">
+        <div class="container">
+            <div class="mv-grid">
+                <div class="mv-card reveal">
+                    <div class="mv-icon">
+                        <i class="fas fa-bullseye"></i>
+                    </div>
+                    <h3>Our Mission</h3>
+                    <p>
+                        To provide reliable, innovative, and energy-efficient solar infrastructure solutions
+                        that improve safety, enhance public spaces, and power sustainable development across
+                        communities, institutions, and businesses.
+                    </p>
+                </div>
+
+                <div class="mv-card reveal">
+                    <div class="mv-icon">
+                        <i class="fas fa-eye"></i>
+                    </div>
+                    <h3>Our Vision</h3>
+                    <p>
+                        To become Africa’s most trusted name in solar street lighting and energy infrastructure,
+                        recognized for quality execution, technical excellence, and long-term impact.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- LEADERSHIP SECTION -->
+    <section class="leadership section-space">
+        <div class="container">
+            <div class="section-heading center reveal">
+                <span class="about-tag">Leadership Team</span>
+                <h2>Meet the Leaders Driving Our Growth</h2>
+                <p>
+                    Our leadership team combines strategic vision, operational excellence, project delivery,
+                    and business growth expertise to power Solar Wizard Nigeria’s impact across Africa.
+                </p>
+            </div>
+
+            <div class="leadership-grid">
+                <div class="leader-card reveal">
+                    <div class="leader-image">
+                        <img src="{{ url_for('static', filename='images/MD-CEO.jpg') }}" alt="Dr Emmanuel Dabo">
+                    </div>
+                    <div class="leader-content">
+                        <h3>Dr Emmanuel Dabo</h3>
+                        <span>Chief Executive Officer (CEO)</span>
+                        <p>
+                            Provides strategic direction and executive leadership, guiding Solar Wizard Nigeria’s
+                            vision in delivering innovative solar energy and infrastructure solutions for
+                            large-scale public and private sector projects.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="leader-card reveal">
+                    <div class="leader-image">
+                        <img src="{{ url_for('static', filename='images/GM.jpg') }}" alt="Amankwe Uzor">
+                    </div>
+                    <div class="leader-content">
+                        <h3>Amankwe Uzor</h3>
+                        <span>General Manager</span>
+                        <p>
+                            Oversees business operations, resource coordination, and organizational performance
+                            to ensure seamless execution, operational efficiency, and consistent service delivery
+                            across all company activities.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="leader-card reveal">
+                    <div class="leader-image">
+                        <img src="{{ url_for('static', filename='images/PM.jpg') }}" alt="Dandi Evelyn">
+                    </div>
+                    <div class="leader-content">
+                        <h3>Dandi Evelyn</h3>
+                        <span>Project Manager</span>
+                        <p>
+                            Leads project planning, implementation, and delivery, ensuring every installation
+                            meets quality standards, timelines, and technical specifications from start to finish.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="leader-card reveal">
+                    <div class="leader-image">
+                        <img src="{{ url_for('static', filename='images/BM.jpg') }}" alt="Miss Dora Ezenwa">
+                    </div>
+                    <div class="leader-content">
+                        <h3>Miss Dora Ezenwa</h3>
+                        <span>Business Development Manager</span>
+                        <p>
+                            Drives partnerships, client engagement, and market expansion by identifying new
+                            opportunities and strengthening Solar Wizard Nigeria’s presence across key sectors
+                            and strategic regions.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- WHY CHOOSE US -->
+    <section class="why-choose section-space">
+        <div class="container">
+            <div class="section-heading center reveal">
+                <span class="about-tag">Why Choose Us</span>
+                <h2>Why Solar Wizard Nigeria Stands Out</h2>
+                <p>
+                    We combine technical expertise, reliable products, and execution excellence to deliver
+                    dependable solar infrastructure solutions for government, communities, and businesses.
+                </p>
+            </div>
+
+            <div class="choose-grid">
+                <div class="choose-card reveal">
+                    <i class="fas fa-solar-panel"></i>
+                    <h3>Specialized Solar Street Lighting</h3>
+                    <p>
+                        We focus on solar street lighting and outdoor energy systems designed for performance,
+                        durability, and long-term value.
+                    </p>
+                </div>
+
+                <div class="choose-card reveal">
+                    <i class="fas fa-diagram-project"></i>
+                    <h3>End-to-End Project Execution</h3>
+                    <p>
+                        From needs assessment and design to installation, commissioning, and post-installation
+                        support, we handle every stage professionally.
+                    </p>
+                </div>
+
+                <div class="choose-card reveal">
+                    <i class="fas fa-city"></i>
+                    <h3>Infrastructure-Scale Solutions</h3>
+                    <p>
+                        Our systems are built for emergency response, public infrastructure, community development,
+                        and large-scale outdoor lighting projects.
+                    </p>
+                </div>
+
+                <div class="choose-card reveal">
+                    <i class="fas fa-award"></i>
+                    <h3>Trusted Flagship Product</h3>
+                    <p>
+                        Everlight Solar Street Light is NDDC-verified and trusted for mission-critical and
+                        high-impact solar lighting projects.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA SECTION -->
+    <section class="about-cta">
+        <div class="container reveal">
+            <span class="about-tag">Let’s Build the Future Together</span>
+            <h2>Need a Trusted Partner for Your Solar Infrastructure Project?</h2>
+            <p>
+                Whether it’s a government project, community development initiative, or private sector installation,
+                Solar Wizard Nigeria is ready to deliver reliable and efficient solar solutions tailored to your needs.
+            </p>
+            <div class="cta-buttons">
+                <a href="{{ url_for('contact') }}" class="btn-primary">Request a Consultation</a>
+                <a href="{{ url_for('projects') }}" class="btn-secondary-dark">View Our Projects</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <p>© 2026 Solar Wizard Nigeria. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Script -->
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>

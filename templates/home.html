@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Solar Wizard | Premium Energy Solutions</title>
+
+<!-- CSS -->
+<link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+
+<!-- Font Awesome -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+
+<header class="header">
+    <div class="container nav">
+        <h2 class="logo">
+            <img src="{{ url_for('static', filename='images/solar_logo1.png') }}" alt="Solar Wizard Logo">
+        </h2>
+        <div class="menu-toggle" id="menu-toggle">☰</div>
+        <nav id="navbar">
+            <ul>
+                <li><a href="{{ url_for('home') }}" class="active">HOME</a></li>
+                <li><a href="{{ url_for('about') }}">ABOUT</a></li>
+                <li><a href="{{ url_for('services') }}">SERVICES</a></li>
+                <li><a href="{{ url_for('projects') }}">PROJECT</a></li>
+                <li><a href="{{ url_for('contact') }}">CONTACT</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+    <div class="hero-slider">
+        <div class="slide slide-1 active"></div>
+        <div class="slide slide-2"></div>
+        <div class="slide slide-3"></div>
+        <div class="slide slide-4"></div>
+    </div>
+
+    <div class="container reveal">
+        <h1>Powering Africa with Smart Solar Energy</h1>
+        <p>Reliable, Efficient & Sustainable Energy Solutions</p>
+        <div class="hero-buttons">
+            <a href="{{ url_for('contact') }}" class="btn primary">Request Consultation</a>
+        </div>
+    </div>
+</section>
+
+<!-- ABOUT PREVIEW -->
+<section class="section">
+    <div class="container reveal">
+        <h2>About Solar Wizard</h2>
+        <p>
+            We provide high-performance solar energy systems designed for
+            residential, commercial, and industrial clients across Nigeria.
+        </p>
+    </div>
+</section>
+
+<!-- SERVICES -->
+<section class="services">
+    <div class="container">
+        <h2 class="reveal">Our Services</h2>
+
+        <div class="service-grid">
+            <div class="card reveal">
+                <i class="fas fa-solar-panel"></i>
+                <h3>Solar Street Lights</h3>
+                <p>Premium all-in-one solar street lights engineered for Africa weather and terrain.</p>
+            </div>
+
+            <div class="card reveal">
+                <i class="fas fa-battery-full"></i>
+                <h3>Project Execution</h3>
+                <p>From design to installation and handover, we manage projects seamlessly.</p>
+            </div>
+
+            <div class="card reveal">
+                <i class="fas fa-tools"></i>
+                <h3>Maintenance</h3>
+                <p>Ongoing monitoring and technical support.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- CORPORATE STATS -->
+<section class="stats">
+    <div class="container">
+        <div class="stat reveal">
+            <h2 class="counter" data-target="500">0</h2>
+            <p>Projects Completed</p>
+        </div>
+        <div class="stat reveal">
+            <h2 class="counter" data-target="1200">0</h2>
+            <p>Happy Clients</p>
+        </div>
+        <div class="stat reveal">
+            <h2 class="counter" data-target="15">0</h2>
+            <p>Years Experience</p>
+        </div>
+    </div>
+</section>
+
+<!-- PROJECT GALLERY -->
+<section class="section">
+    <div class="container">
+        <h2 class="reveal">Recent Projects</h2>
+
+        <div class="gallery">
+            <img src="{{ url_for('static', filename='images/solar1.jpg') }}" class="reveal gallery-img">
+            <img src="{{ url_for('static', filename='images/solar2.jpg') }}" class="reveal gallery-img">
+            <img src="{{ url_for('static', filename='images/solar 3.jpg') }}" class="reveal gallery-img">
+        </div>
+    </div>
+</section>
+
+<!-- LIGHTBOX -->
+<div class="lightbox" id="lightbox">
+    <span class="close">&times;</span>
+    <span class="prev">&#10094;</span>
+    <span class="next">&#10095;</span>
+    <img class="lightbox-content" id="lightbox-img">
+</div>
+
+<!-- TESTIMONIAL SLIDER -->
+<section class="testimonials">
+    <div class="container">
+        <h2 class="reveal">What Our Clients Say</h2>
+        <div class="testimonial-box">
+            <p id="testimonial-text">
+                Solar Wizard transformed our energy system completely.
+            </p>
+            <h4 id="testimonial-author">– Business Owner</h4>
+        </div>
+    </div>
+</section>
+
+<!-- CALL TO ACTION -->
+<section class="cta">
+    <div class="container reveal">
+        <h2>Ready to Go Solar?</h2><br>
+        <a href="{{ url_for('contact') }}" class="btn primary">Get Started Today</a>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Solar Wizard. All Rights Reserved.</p>
+</footer>
+
+<!-- JS -->
+<script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>

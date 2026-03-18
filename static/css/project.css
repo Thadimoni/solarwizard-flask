@@ -1,0 +1,629 @@
+/* =========================
+   PROJECT PAGE STYLES
+========================= */
+
+:root {
+    --primary: #0a1f44;
+    --secondary: #f5b400;
+    --text-dark: #1f2d3d;
+    --text-light: #5f6b7a;
+    --white: #ffffff;
+    --bg-light: #f8fbff;
+    --border: #e8eef5;
+    --shadow: 0 18px 45px rgba(0, 0, 0, 0.08);
+    --shadow-hover: 0 24px 55px rgba(0, 0, 0, 0.12);
+}
+
+/* =========================
+   GLOBAL HELPERS
+========================= */
+.section-space {
+    padding: 100px 0;
+}
+
+.section-heading {
+    max-width: 850px;
+    margin: 0 auto 50px;
+}
+
+.section-heading.center {
+    text-align: center;
+}
+
+.section-tag,
+.page-tag {
+    display: inline-block;
+    background: rgba(245, 180, 0, 0.12);
+    color: var(--secondary);
+    font-size: 0.9rem;
+    font-weight: 700;
+    padding: 10px 18px;
+    border-radius: 999px;
+    margin-bottom: 18px;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+}
+
+.section-heading h2 {
+    font-size: 2.6rem;
+    color: var(--primary);
+    margin-bottom: 16px;
+    line-height: 1.2;
+    font-weight: 800;
+}
+
+.section-heading p {
+    font-size: 1.05rem;
+    color: var(--text-light);
+    line-height: 1.9;
+}
+
+/* =========================
+   DROPDOWN NAVBAR
+========================= */
+#navbar ul li.dropdown {
+    position: relative;
+}
+
+#navbar ul li.dropdown > a i {
+    margin-left: 8px;
+    font-size: 0.75rem;
+}
+
+#navbar ul li .dropdown-menu {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    min-width: 260px;
+    background: #ffffff;
+    box-shadow: 0 18px 45px rgba(0,0,0,0.12);
+    border-radius: 14px;
+    padding: 10px 0;
+    display: none;
+    z-index: 999;
+    border: 1px solid #eef2f7;
+}
+
+#navbar ul li.dropdown:hover .dropdown-menu {
+    display: block;
+}
+
+#navbar ul li .dropdown-menu li {
+    display: block;
+    width: 100%;
+}
+
+#navbar ul li .dropdown-menu li a {
+    display: block;
+    padding: 12px 18px;
+    color: var(--primary);
+    text-decoration: none;
+    font-size: 0.95rem;
+    font-weight: 600;
+    transition: 0.3s ease;
+    white-space: nowrap;
+}
+
+#navbar ul li .dropdown-menu li a:hover {
+    background: #f8fbff;
+    color: var(--secondary);
+}
+
+/* =========================
+   HERO SECTION
+========================= */
+.project-hero {
+    position: relative;
+    min-height: 88vh;
+    display: flex;
+    align-items: center;
+    background:
+        linear-gradient(rgba(10, 31, 68, 0.75), rgba(10, 31, 68, 0.85)),
+        url("../images/hero2.jpg") center/cover no-repeat;
+    overflow: hidden;
+}
+
+.project-hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(circle at top right, rgba(245,180,0,0.18), transparent 35%);
+    pointer-events: none;
+}
+
+.project-hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 850px;
+    text-align: center;
+    margin: 0 auto;
+    padding-top: 60px;
+}
+
+.project-hero-content h1 {
+    font-size: 3.4rem;
+    color: var(--white);
+    line-height: 1.15;
+    margin-bottom: 20px;
+    font-weight: 800;
+}
+
+.project-hero-content p {
+    font-size: 1.1rem;
+    color: rgba(255,255,255,0.9);
+    line-height: 1.9;
+    max-width: 760px;
+    margin: 0 auto 30px;
+}
+
+/* =========================
+   INTRO
+========================= */
+.project-intro {
+    background: var(--white);
+}
+
+/* =========================
+   FILTER BUTTONS
+========================= */
+.project-filter-section {
+    padding: 0 0 20px;
+    background: var(--white);
+}
+
+.filter-wrapper {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    justify-content: center;
+}
+
+.filter-btn {
+    background: #f8fbff;
+    color: var(--primary);
+    border: 1px solid var(--border);
+    padding: 12px 22px;
+    border-radius: 999px;
+    cursor: pointer;
+    font-weight: 700;
+    font-size: 0.95rem;
+    transition: 0.3s ease;
+}
+
+.filter-btn:hover,
+.filter-btn.active {
+    background: var(--primary);
+    color: var(--white);
+    border-color: var(--primary);
+}
+
+/* =========================
+   PROJECT GRID
+========================= */
+.projects-grid-section {
+    background: var(--bg-light);
+}
+
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+}
+
+.project-card {
+    background: var(--white);
+    border-radius: 24px;
+    overflow: hidden;
+    border: 1px solid var(--border);
+    box-shadow: var(--shadow);
+    transition: 0.35s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-10px);
+    box-shadow: var(--shadow-hover);
+}
+
+.project-image {
+    position: relative;
+    overflow: hidden;
+}
+
+.project-image img {
+    width: 100%;
+    height: 270px;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.4s ease;
+}
+
+.project-card:hover .project-image img {
+    transform: scale(1.06);
+}
+
+.project-badge {
+    position: absolute;
+    top: 16px;
+    left: 16px;
+    background: var(--secondary);
+    color: var(--primary);
+    padding: 8px 14px;
+    border-radius: 999px;
+    font-size: 0.8rem;
+    font-weight: 800;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+}
+
+.project-content {
+    padding: 26px 24px;
+}
+
+.project-content h3 {
+    font-size: 1.25rem;
+    color: var(--primary);
+    margin-bottom: 12px;
+    line-height: 1.35;
+    font-weight: 700;
+}
+
+.project-content p {
+    color: var(--text-light);
+    line-height: 1.8;
+    margin-bottom: 18px;
+    font-size: 0.96rem;
+}
+
+.project-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    font-size: 0.9rem;
+    color: var(--text-dark);
+    font-weight: 600;
+}
+
+.project-meta span i {
+    color: var(--secondary);
+    margin-right: 6px;
+}
+
+/* =========================
+   FEATURED PROJECT
+========================= */
+.featured-project {
+    background: var(--white);
+}
+
+.featured-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+    align-items: center;
+}
+
+.featured-image img {
+    width: 100%;
+    min-height: 520px;
+    object-fit: cover;
+    display: block;
+    border-radius: 28px;
+    box-shadow: var(--shadow);
+}
+
+.featured-content h2 {
+    font-size: 2.5rem;
+    color: var(--primary);
+    margin-bottom: 18px;
+    line-height: 1.2;
+}
+
+.featured-content p {
+    color: var(--text-light);
+    line-height: 1.9;
+    margin-bottom: 28px;
+    font-size: 1rem;
+}
+
+.featured-points {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    margin-bottom: 30px;
+}
+
+.point-box {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: #f9fbfd;
+    border: 1px solid var(--border);
+    padding: 16px 18px;
+    border-radius: 16px;
+    color: var(--text-dark);
+    font-weight: 600;
+}
+
+.point-box i {
+    color: var(--secondary);
+}
+
+/* =========================
+   FLAGSHIP PRODUCT
+========================= */
+.flagship-product {
+    background: var(--bg-light);
+}
+
+.flagship-product-card {
+    display: grid;
+    grid-template-columns: 1fr 1.1fr;
+    gap: 35px;
+    align-items: center;
+    background: var(--white);
+    border-radius: 28px;
+    padding: 30px;
+    box-shadow: var(--shadow);
+    border: 1px solid var(--border);
+}
+
+.flagship-left img {
+    width: 100%;
+    height: 420px;
+    object-fit: cover;
+    border-radius: 22px;
+    display: block;
+}
+
+.flagship-right h3 {
+    font-size: 2rem;
+    color: var(--primary);
+    margin-bottom: 14px;
+}
+
+.flagship-right p {
+    color: var(--text-light);
+    line-height: 1.9;
+    margin-bottom: 24px;
+}
+
+.flagship-features {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+}
+
+.feature-item {
+    background: #f8fbff;
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 14px 16px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: var(--text-dark);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.feature-item i {
+    color: var(--secondary);
+}
+
+/* =========================
+   PRODUCT SHOWCASE
+========================= */
+.product-showcase {
+    background: var(--white);
+}
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px;
+}
+
+.product-card {
+    background: #f9fbfd;
+    border: 1px solid var(--border);
+    border-radius: 22px;
+    padding: 30px 24px;
+    text-align: center;
+    transition: 0.3s ease;
+}
+
+.product-card:hover {
+    transform: translateY(-8px);
+    box-shadow: var(--shadow);
+    background: var(--white);
+}
+
+.product-icon {
+    width: 72px;
+    height: 72px;
+    margin: 0 auto 18px;
+    border-radius: 18px;
+    background: rgba(245, 180, 0, 0.12);
+    color: var(--secondary);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.8rem;
+}
+
+.product-card h3 {
+    font-size: 1.15rem;
+    color: var(--primary);
+    margin-bottom: 12px;
+    font-weight: 700;
+}
+
+.product-card p {
+    color: var(--text-light);
+    line-height: 1.8;
+    font-size: 0.95rem;
+}
+
+/* =========================
+   CTA
+========================= */
+.project-cta {
+    padding: 100px 0;
+    background:
+        linear-gradient(rgba(10, 31, 68, 0.92), rgba(10, 31, 68, 0.92)),
+        url("images/solar3.jpg") center/cover no-repeat;
+    text-align: center;
+}
+
+.project-cta h2 {
+    color: var(--white);
+    font-size: 2.5rem;
+    margin-bottom: 16px;
+    line-height: 1.2;
+}
+
+.project-cta p {
+    max-width: 760px;
+    margin: 0 auto 28px;
+    color: rgba(255,255,255,0.88);
+    line-height: 1.9;
+    font-size: 1rem;
+}
+
+/* =========================
+   BUTTON SECONDARY
+========================= */
+.btn.secondary {
+    display: inline-block;
+    background: transparent;
+    color: var(--primary);
+    border: 2px solid var(--primary);
+    padding: 14px 28px;
+    border-radius: 999px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: 0.3s ease;
+}
+
+.btn.secondary:hover {
+    background: var(--primary);
+    color: var(--white);
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+@media (max-width: 1200px) {
+    .projects-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .product-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 992px) {
+    .project-hero-content h1 {
+        font-size: 2.8rem;
+    }
+
+    .featured-grid,
+    .flagship-product-card {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .featured-content,
+    .flagship-right {
+        text-align: center;
+    }
+
+    .featured-points,
+    .flagship-features {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .featured-image img {
+        min-height: auto;
+    }
+}
+
+@media (max-width: 768px) {
+    .section-space {
+        padding: 75px 0;
+    }
+
+    .project-hero {
+        min-height: 78vh;
+    }
+
+    .project-hero-content {
+        padding-top: 40px;
+    }
+
+    .project-hero-content h1 {
+        font-size: 2.2rem;
+    }
+
+    .project-hero-content p {
+        font-size: 1rem;
+    }
+
+    .section-heading h2,
+    .featured-content h2,
+    .flagship-right h3,
+    .project-cta h2 {
+        font-size: 2rem;
+    }
+
+    .projects-grid,
+    .product-grid,
+    .featured-points,
+    .flagship-features {
+        grid-template-columns: 1fr;
+    }
+
+    .project-meta {
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    /* mobile dropdown fix */
+    #navbar ul li .dropdown-menu {
+        position: static;
+        display: block;
+        box-shadow: none;
+        border: none;
+        background: transparent;
+        padding: 6px 0 0 15px;
+        min-width: 100%;
+    }
+
+    #navbar ul li .dropdown-menu li a {
+        padding: 8px 0;
+        font-size: 0.9rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .project-hero-content h1 {
+        font-size: 1.8rem;
+    }
+
+    .section-heading h2,
+    .featured-content h2,
+    .flagship-right h3,
+    .project-cta h2 {
+        font-size: 1.65rem;
+    }
+
+    .project-content,
+    .product-card,
+    .flagship-product-card {
+        padding: 20px;
+    }
+
+    .filter-btn {
+        width: 100%;
+        text-align: center;
+    }
+}

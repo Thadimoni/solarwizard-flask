@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projects | Solar Wizard Nigeria</title>
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}" />
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/project.css') }}" />
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- =========================
+       HEADER / NAVBAR
+  ========================== -->
+  <header class="header">
+    <div class="container nav">
+      <h2 class="logo">
+        <img src="{{ url_for('static', filename='images/solar_logo1.png') }}" alt="Solar Wizard Nigeria Logo">
+      </h2>
+
+      <div class="menu-toggle" id="menu-toggle">☰</div>
+
+      <nav id="navbar">
+        <ul>
+          <li><a href="{{ url_for('home') }}">HOME</a></li>
+          <li><a href="{{ url_for('about') }}">ABOUT</a></li>
+          <li><a href="{{ url_for('services') }}">SERVICES</a></li>
+
+          <!-- PRODUCTS DROPDOWN -->
+          <li class="dropdown">
+            <a href="{{ url_for('projects') }}" class="active">PROJECTS <i class="fas fa-chevron-down"></i></a>
+            <ul class="dropdown-menu">
+              <li><a href="#flagship-product">Everlight Solar Street Light</a></li>
+              <li><a href="#product-showcase">Solar Street Lighting Systems</a></li>
+              <li><a href="#product-showcase">Outdoor Lighting Infrastructure</a></li>
+              <li><a href="#product-showcase">Energy Storage Solutions</a></li>
+            </ul>
+          </li>
+
+          <li><a href="{{ url_for('contact') }}">CONTACT</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- =========================
+       HERO SECTION
+  ========================== -->
+  <section class="project-hero">
+    <div class="project-hero-overlay"></div>
+    <div class="container project-hero-content reveal">
+      <span class="page-tag">Our Portfolio</span>
+      <h1>Projects & Product Excellence</h1>
+      <p>
+        Explore our premium portfolio of solar street lighting, infrastructure
+        deployment, outdoor lighting systems, and sustainable energy solutions
+        delivered across Nigeria and beyond.
+      </p>
+      <a href="{{ url_for('contact') }}" class="btn primary">Start Your Project</a>
+    </div>
+  </section>
+
+  <!-- =========================
+       INTRO
+  ========================== -->
+  <section class="project-intro section-space">
+    <div class="container">
+      <div class="section-heading center reveal">
+        <span class="section-tag">What We Deliver</span>
+        <h2>Built for Performance. Designed for Impact.</h2>
+        <p>
+          Solar Wizard Nigeria executes high-value solar and infrastructure projects
+          with a strong focus on quality, durability, energy efficiency, and
+          long-term operational value.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================
+       PROJECT FILTER
+  ========================== -->
+  <section class="project-filter-section">
+    <div class="container">
+      <div class="filter-wrapper reveal">
+        <button class="filter-btn active" data-filter="all">All Projects</button>
+        <button class="filter-btn" data-filter="solar-lighting">Solar Lighting</button>
+        <button class="filter-btn" data-filter="infrastructure">Infrastructure</button>
+        <button class="filter-btn" data-filter="commercial">Commercial</button>
+        <button class="filter-btn" data-filter="community">Community</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================
+       PROJECT GRID
+  ========================== -->
+  <section class="projects-grid-section section-space">
+    <div class="container">
+      <div class="projects-grid">
+        <!-- Example project card -->
+        <div class="project-card reveal" data-category="solar-lighting">
+          <div class="project-image">
+            <img src="{{ url_for('static', filename='images/solar1.jpg') }}" alt="Solar Street Light Project">
+            <span class="project-badge">Solar Lighting</span>
+          </div>
+          <div class="project-content">
+            <h3>Urban Solar Street Lighting Deployment</h3>
+            <p>
+              Large-scale installation of solar street lights for urban roadways,
+              improving visibility, safety, and energy efficiency.
+            </p>
+            <div class="project-meta">
+              <span><i class="fas fa-map-marker-alt"></i> Nigeria</span>
+              <span><i class="fas fa-bolt"></i> Public Infrastructure</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card reveal" data-category="solar-lighting">
+          <div class="project-image">
+            <img src="{{ url_for('static', filename='images/solar2.jpg') }}" alt="Solar Street Light Project">
+            <span class="project-badge">Solar Lighting</span>
+          </div>
+          <div class="project-content">
+            <h3>Urban Solar Street Lighting Deployment</h3>
+            <p>
+              Large-scale installation of solar street lights for urban roadways,
+              improving visibility, safety, and energy efficiency.
+            </p>
+            <div class="project-meta">
+              <span><i class="fas fa-map-marker-alt"></i> Nigeria</span>
+              <span><i class="fas fa-bolt"></i> Public Infrastructure</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="project-card reveal" data-category="solar-lighting">
+          <div class="project-image">
+            <img src="{{ url_for('static', filename='images/solar5.jpg') }}" alt="Solar Street Light Project">
+            <span class="project-badge">Solar Lighting</span>
+          </div>
+          <div class="project-content">
+            <h3>Urban Solar Street Lighting Deployment</h3>
+            <p>
+              Large-scale installation of solar street lights for urban roadways,
+              improving visibility, safety, and energy efficiency.
+            </p>
+            <div class="project-meta">
+              <span><i class="fas fa-map-marker-alt"></i> Nigeria</span>
+              <span><i class="fas fa-bolt"></i> Public Infrastructure</span>
+            </div>
+          </div>
+        </div>
+        <!-- Add other projects similarly using {{ url_for('static', filename='images/yourimage.jpg') }} -->
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================
+       CTA
+  ========================== -->
+  <section class="project-cta">
+    <div class="container reveal">
+      <h2>Ready to Build Your Next Solar Project?</h2>
+      <p>
+        Partner with Solar Wizard Nigeria for premium project execution,
+        smart energy systems, and dependable outdoor lighting infrastructure.
+      </p>
+      <a href="{{ url_for('contact') }}" class="btn primary">Get in Touch</a>
+    </div>
+  </section>
+
+  <!-- =========================
+       FOOTER
+  ========================== -->
+  <footer>
+    <p>© 2026 Solar Wizard Nigeria. All Rights Reserved.</p>
+  </footer>
+
+  <!-- JS -->
+  <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>
